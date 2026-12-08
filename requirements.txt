@@ -4,3 +4,4 @@ dnspython>=2.4.0
 free-proxy>=1.1.1
 rich>=13.7.0
 streamlit>=1.40
+ddgs>=9.0
